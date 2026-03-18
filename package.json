@@ -1,0 +1,16 @@
+{
+  "name": "nodejs-crash-2026",
+  "version": "1.0.0",
+  "description": "Node.js crash course code",
+  "license": "MIT",
+  "author": "Adrian",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon --env-file=.env server2.js"
+  },
+  "devDependencies": {
+    "@types/node": "^25.5.0",
+    "nodemon": "^3.1.14"
+  }
+}

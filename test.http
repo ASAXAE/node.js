@@ -1,0 +1,19 @@
+### 测试 Node.js Server 接口
+
+# 获取所有用户
+GET http://localhost:4000/api/users
+
+###
+
+# 获取单个用户
+GET http://localhost:4000/api/users/1
+
+###
+
+# 创建新用户
+POST http://localhost:4000/api/users
+Content-Type: application/json
+
+{
+  "name": "Tom"
+}
